@@ -1,0 +1,8 @@
+﻿.skills-cluster {
+  gap: 0.75rem;
+}
+
+.skill-category-card {
+  display: grid;
+  gap: 1rem;
+}

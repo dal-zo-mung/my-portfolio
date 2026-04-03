@@ -1,0 +1,125 @@
+﻿{
+  "name": "Dal Zo Mung",
+  "shortName": "Philip",
+  "role": "Full-stack Developer & Backend Specialist",
+  "tagline": "Engineering scalable backend architectures and intelligent AI-driven solutions.",
+  "bio": "I specialize in developing robust server-side logic and integrating Generative AI to create intelligent applications. I focus on high-performance APIs, database optimization, and maintainable backend architecture.",
+  "about": "I am a developer with a design-sensitive approach who enjoys translating ideas into clear, engaging interfaces. My work focuses on usability, accessibility, performance, and building systems that stay easy to update as projects grow.",
+  "location": "Yangon, Myanmar",
+  "availability": "Available for freelance, contract, and full-time opportunities.",
+  "email": "dalzomung.mung@gmail.com",
+  "phone": "+95 9 762 010 113",
+  "profileImage": "assets/images/My-Photo.jpg",
+  "imageAlt": "Portrait of Dal Zo Mung ",
+  "heroStats": [
+    {
+      "label": "Years of experience",
+      "value": "1.3+"
+    },
+    {
+      "label": "Projects shipped",
+      "value": "5+"
+    },
+    {
+      "label": "Focus areas",
+      "value": "Backend Development, API Design, Database Management"
+    }
+  ],
+  "highlights": [
+    {
+      "title": "AI-First Approach:",
+      "description": "I specialize in integrating intelligent services using Gemini and Groq APIs to build automation and smart backend services."
+    },
+    {
+      "title": "Maintainable Systems:",
+      "description": "I design RESTful APIs and database schemas using Node.js and MongoDB that are built for performance, security, and long-term growth."
+    },
+    {
+      "title": "Engineering Standard:",
+      "description": "With a solid foundation from ITPEC IP certification, I bring a disciplined, structured approach to code quality and system analysis."
+    }
+  ],
+  "values": [
+    {
+      "title": "Efficiency",
+      "description": "APIs should be optimized for minimum latency and high throughput, not slow down the application."
+    },
+    {
+      "title": "Scalability",
+      "description": "Clean system architecture and well-designed database schemas ensure the backend can grow seamlessly with user demand."
+    },
+    {
+      "title": "Maintainability",
+      "description": "Well-structured, documented code and solid test coverage create a foundation for long-term system health and easier future iterations."
+    }
+  ],
+  "experience": [
+    {
+      "role": "AI Developer & Participant (Member of Team M-Matrix)",
+      "company": "AI Ready ASEAN Youth Challenge",
+      "period": "2026 - Present",
+      "summary": "Participating in the AI Ready ASEAN Youth Challenge with the EduBridge-AI project, focusing on integrating Generative AI into career roadmap platforms."
+    },
+    {
+      "role": "ITPEC Certified Professional",
+      "company": "ITPEC (IP + FE Certifications)",
+      "period": "2025 - 2026",
+      "summary": "Successfully passed the ITPEC IP (Information Processing) exam and currently preparing for the ITPEC FE (Fundamental Engineer) certification to strengthen core engineering principles."
+    },
+    {
+      "role": "Full Stack Developer (Self-Employed/Freelance)",
+      "company": "Self-Employed",
+      "period": "2025 - 2026",
+      "summary": "Developed several projects including a Lyric Web Application (M-Music) using the MERN stack and experimented with AI Agent testing using FastAPI and various AI APIs."
+    }
+  ],
+  "cta": {
+    "eyebrow": "Contact",
+    "title": "Ready to build something together?",
+    "description": "Reach out by email and I'll get back to you as soon as possible.",
+    "primaryButton": {
+      "text": "Email Me",
+      "url": "contact.html"
+    },
+    "secondaryButton": {
+      "text": "Learn More",
+      "url": "about.html"
+    }
+  },
+  "heroCard": {
+    "label": "Currently",
+    "title": "Full-stack Developer & Backend Specialist",
+    "text": "Available for freelance, contract, and full-time opportunities."
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/dal-zo-mung",
+      "handle": "@dal-zo-mung"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/dal-zo-mung-a0b1c1/",
+      "handle": "dal-zo-mung-a0b1c1"
+    },
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/dalzomung",
+      "handle": "dalzomung"
+    }
+  ],
+  "homeSections": {
+    "heroSnapshot": {
+      "eyebrow": "Quick Snapshot",
+      "title": "What I focus on"
+    },
+    "featuredWork": {
+      "eyebrow": "Featured Work",
+      "title": "Technical Showcases"
+    },
+    "coreSkills": {
+      "eyebrow": "Core Skills",
+      "title": "Tools and strengths"
+    }
+  }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="About page with biography, experience, values, and career highlights."
+    />
+    <title>About | Dal Zo Mung Portfolio</title>
+    <link rel="icon" href="assets/images/my-photo1.jpg" sizes="any" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page page-about" data-page="about">
+    <div class="site-shell">
+      <div data-component="header"></div>
+
+      <main id="main-content">
+        <section class="section page-intro-section">
+          <div class="container split-grid intro-grid">
+            <div class="stack" data-reveal>
+              <p class="eyebrow js-about-eyebrow">About Me</p>
+              <h1 js-about-title>Engineering Robust Backend Solutions with a Design-Minded Core</h1>
+              <p class="lead js-profile-about">
+                I enjoy transforming complex ideas into polished, accessible,
+                and maintainable web experiences.
+              </p>
+            </div>
+
+            <div class="surface intro-panel stack" data-reveal>
+              <p class="meta-label">Based In</p>
+              <p class="meta-value js-profile-location">Yangon, Myanmar</p>
+              <p class="meta-label">Primary Focus</p>
+              <p class="meta-value js-profile-role">
+                Frontend Development & UI Design
+              </p>
+              <p class="meta-label">Availability</p>
+              <p class="meta-value js-profile-availability">
+                Open to new opportunities
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-muted">
+          <div class="container">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow js-highlights-eyebrow">Highlights</p>
+              <h2 js-highlights-title>What I bring to projects</h2>
+            </div>
+            <div
+              id="highlight-list"
+              class="grid auto-grid highlight-grid"
+              aria-live="polite"
+            ></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow js-experience-eyebrow">Experience</p>
+              <h2 js-experience-title>Career timeline</h2>
+
+            </div>
+            <div id="experience-list" class="timeline" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <section class="section section-muted">
+          <div class="container">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow js-values-eyebrow">Values</p>
+              <h2 js-values-title>How I like to work</h2>
+            </div>
+            <div
+              id="value-list"
+              class="grid auto-grid values-grid"
+              aria-live="polite"
+            ></div>
+          </div>
+        </section>
+      </main>
+
+      <div data-component="footer"></div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

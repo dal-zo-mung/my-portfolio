@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Skills page with categorized technical and workflow strengths."
+    />
+    <title>Skills | Dal Zo Mung Portfolio</title>
+    <link rel="icon" href="assets/images/my-photo1.jpg" sizes="any" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page page-skills" data-page="skills">
+    <div class="site-shell">
+      <div data-component="header"></div>
+
+      <main id="main-content">
+        <section class="section page-intro-section">
+          <div class="container stack page-intro" data-reveal>
+            <p class="eyebrow js-skills-page-eyebrow"></p>
+            <h1 class="js-skills-page-title"></h1>
+            <p class="lead js-skills-page-subtitle"></p>
+          </div>
+        </section>
+
+        <section class="section section-muted">
+          <div class="container">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow js-skills-featured-eyebrow"></p>
+              <h2 class="js-skills-featured-title"></h2>
+            </div>
+            <div
+              id="skills-featured"
+              class="cluster skills-cluster"
+              aria-live="polite"
+            ></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow js-skills-categories-eyebrow"></p>
+              <h2 class="js-skills-categories-title"></h2>
+            </div>
+            <div
+              id="skills-categories"
+              class="grid auto-grid skill-category-grid"
+              aria-live="polite"
+            ></div>
+          </div>
+        </section>
+      </main>
+
+      <div data-component="footer"></div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

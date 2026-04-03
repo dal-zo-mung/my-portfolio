@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Contact page with direct contact details and an accessible validated form."
+    />
+    <title>Contact | Dal Zo Mung Portfolio</title>
+    <link rel="icon" href="assets/images/my-photo1.jpg" sizes="any" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page page-contact" data-page="contact">
+    <div class="site-shell">
+      <div data-component="header"></div>
+
+      <main id="main-content">
+        <section class="section page-intro-section">
+          <div class="container contact-page-stack">
+            <div class="stack contact-intro" data-reveal>
+              <p class="eyebrow js-contact-page-eyebrow"></p>
+              <h1 class="js-contact-page-title"></h1>
+              <p class="lead js-contact-page-subtitle"></p>
+            </div>
+
+            <div class="split-grid contact-hero-grid">
+              <aside class="surface contact-details-card stack" data-reveal>
+                <h2 class="contact-card-title js-contact-details-title">Contact Details</h2>
+                <div id="contact-details" class="contact-details"></div>
+              </aside>
+
+              <div class="surface contact-panel" data-reveal>
+                <form id="contact-form" class="contact-form" novalidate>
+                  <!-- Form content populated by JavaScript -->
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <div data-component="footer"></div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

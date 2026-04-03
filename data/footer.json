@@ -1,0 +1,40 @@
+{
+  "brand": {
+    "eyebrow": "Portfolio",
+    "name": "Dal Zo Mung",
+    "description": "I build clean, responsive, and accessible web experiences that are easy to maintain over time."
+  },
+  "links": [
+    {
+      "title": "Quick Links",
+      "items": [
+        {
+          "label": "Home",
+          "url": "index.html"
+        },
+        {
+          "label": "About",
+          "url": "about.html"
+        },
+        {
+          "label": "Projects",
+          "url": "projects.html"
+        },
+        {
+          "label": "Skills",
+          "url": "skills.html"
+        },
+        {
+          "label": "Contact",
+          "url": "contact.html"
+        }
+      ]
+    }
+  ],
+  "contact": {
+    "title": "Contact",
+    "email": "dalzomung.mung@gmail.com",
+    "location": "Yangon, Myanmar"
+  },
+  "copyright": "© 2026 Dal Zo Mung. All rights reserved."
+}

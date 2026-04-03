@@ -1,0 +1,49 @@
+﻿:root {
+  color-scheme: light;
+  --color-bg: #f6f2ea;
+  --color-bg-alt: #efe7db;
+  --color-surface: rgba(255, 253, 249, 0.82);
+  --color-surface-strong: #fffdf8;
+  --color-text: #171a22;
+  --color-muted: #5d6674;
+  --color-border: rgba(23, 26, 34, 0.12);
+  --color-primary: #0f766e;
+  --color-primary-strong: #115e59;
+  --color-primary-soft: rgba(15, 118, 110, 0.12);
+  --color-accent: #b45309;
+  --color-accent-soft: rgba(180, 83, 9, 0.12);
+  --color-success: #047857;
+  --color-error: #b91c1c;
+  --color-error-soft: rgba(185, 28, 28, 0.12);
+  --shadow-sm: 0 14px 32px rgba(23, 26, 34, 0.08);
+  --shadow-lg: 0 30px 70px rgba(23, 26, 34, 0.14);
+  --radius-sm: 0.75rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+  --radius-xl: 2rem;
+  --font-sans: "Aptos", "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+  --container-width: min(1120px, calc(100% - 2rem));
+  --section-space: clamp(4rem, 7vw, 7rem);
+  --transition-base: 180ms ease;
+  --transition-slow: 360ms ease;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --color-bg: #10141d;
+  --color-bg-alt: #171d29;
+  --color-surface: rgba(23, 29, 41, 0.82);
+  --color-surface-strong: #1b2230;
+  --color-text: #f3f5f7;
+  --color-muted: #bac3cf;
+  --color-border: rgba(243, 245, 247, 0.12);
+  --color-primary: #34d399;
+  --color-primary-strong: #10b981;
+  --color-primary-soft: rgba(52, 211, 153, 0.16);
+  --color-accent: #f59e0b;
+  --color-accent-soft: rgba(245, 158, 11, 0.14);
+  --color-error-soft: rgba(239, 68, 68, 0.16);
+  --shadow-sm: 0 16px 34px rgba(0, 0, 0, 0.24);
+  --shadow-lg: 0 32px 72px rgba(0, 0, 0, 0.34);
+}

@@ -1,0 +1,77 @@
+﻿html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, var(--color-primary-soft), transparent 34%),
+    radial-gradient(circle at top right, var(--color-accent-soft), transparent 28%),
+    linear-gradient(180deg, var(--color-bg), var(--color-bg-alt));
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 5vw, 5.2rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+}
+
+h3 {
+  font-size: 1.35rem;
+}
+
+p,
+li,
+label,
+input,
+textarea,
+button,
+a {
+  font-size: 1rem;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+p {
+  color: var(--color-muted);
+}
+
+strong,
+b {
+  color: var(--color-text);
+}
+
+a {
+  text-decoration: none;
+  transition: color var(--transition-base), opacity var(--transition-base),
+    border-color var(--transition-base), background-color var(--transition-base);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--color-primary);
+}
+
+code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.45rem;
+  background: var(--color-primary-soft);
+  color: var(--color-text);
+  font-family: Consolas, "Courier New", monospace;
+}

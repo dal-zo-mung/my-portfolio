@@ -1,0 +1,18 @@
+{
+  "pageTitle": "About | DZM Portfolio",
+  "eyebrow": "About Me",
+  "title": "Engineering Robust Backend Solutions with a Design-Minded Core",
+  "subtitle": "I enjoy transforming complex ideas into polished, accessible, and maintainable web experiences.",
+  "highlights": {
+    "eyebrow": "Highlights",
+    "title": "What I bring to projects"
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Career & Education Timeline"
+  },
+  "values": {
+    "eyebrow": "Values",
+    "title": "How I like to work"
+  }
+}

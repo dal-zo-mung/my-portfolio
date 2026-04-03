@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio home page featuring profile, selected projects, and core skills."
+    />
+    <title>Dal Zo Mung | Portfolio</title>
+    <link rel="icon" href="assets/images/my-photo1.jpg" sizes="any" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page page-home" data-page="home">
+    <div class="site-shell">
+      <!-- Shared navigation is injected here so it can be reused on every page. -->
+      <div data-component="header"></div>
+
+      <main id="main-content">
+        <section class="section hero-section">
+          <div class="container hero-grid">
+            <div class="stack hero-copy" data-reveal>
+              <p class="eyebrow js-profile-role">Full-stack Developer & Backend Specialist</p>
+              <h1 class="hero-title">
+                <span class="js-profile-name">Dal Zo Mung</span>
+              </h1>
+              <p class="hero-tagline js-profile-tagline"></p>
+              <p class="hero-text js-profile-bio">I specialize in developing --------------- maintainable backend architecture.</p>
+
+              <div class="cluster hero-actions">
+                <a class="button button-primary" href="projects.html"
+                  >View Projects</a
+                >
+                <a class="button button-secondary" href="contact.html"
+                  >Get in Touch</a
+                >
+              </div>
+            </div>
+
+            <div class="hero-visual surface" data-reveal>
+              <img
+                class="profile-portrait js-profile-image"
+                src="assets/images/My-Profile.jpg"
+                alt="Portrait of Dal Zo Mung"
+                loading="lazy"
+              />
+              <div class="hero-card stack">
+                <p class="hero-card-label js-hero-card-label">Currently</p>
+                <p class="hero-card-title js-hero-card-title">
+                  Full-stack Developer & Backend Specialist
+                </p>
+                <p class="hero-card-text js-hero-card-text">
+                  Available for freelance and full-time opportunities
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section-muted">
+          <div class="container">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow js-home-hero-snapshot-eyebrow"></p>
+              <h2 class="js-home-hero-snapshot-title"></h2>
+            </div>
+            <div
+              id="hero-stats"
+              class="grid auto-grid stats-grid"
+              aria-live="polite"
+            ></div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow js-home-featured-work-eyebrow"></p>
+              <h2 class="js-home-featured-work-title"></h2>
+
+            </div>
+            <div
+              id="featured-projects"
+              class="grid auto-grid project-grid"
+              aria-live="polite"
+            ></div>
+          </div>
+        </section>
+
+        <section class="section section-muted">
+          <div class="container">
+            <div class="section-heading" data-reveal>
+              <p class="eyebrow js-home-core-skills-eyebrow"></p>
+              <h2 class="js-home-core-skills-title"></h2>
+
+            </div>
+            <div
+              id="skills-preview"
+              class="grid auto-grid skill-preview-grid"
+              aria-live="polite"
+            ></div>
+          </div>
+        </section>
+
+        <section class="section cta-section">
+          <div class="container">
+            <div class="surface cta-card stack center-text" data-reveal>
+              <!-- CTA content populated by JavaScript -->
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Shared footer is injected here so updates only happen in one place. -->
+      <div data-component="footer"></div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

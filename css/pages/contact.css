@@ -1,0 +1,121 @@
+﻿.contact-page-stack {
+  display: grid;
+  gap: 2rem;
+}
+
+.contact-intro {
+  max-width: 62rem;
+}
+
+.contact-hero-grid {
+  display: grid;
+  align-items: start;
+  gap: 1.75rem;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+}
+
+.contact-details-card,
+.contact-panel {
+  min-width: 0;
+  padding: clamp(1.4rem, 3vw, 2rem);
+}
+
+.contact-details-card {
+  background:
+    radial-gradient(circle at bottom right, var(--color-primary-soft), transparent 24%),
+    var(--color-surface);
+}
+
+.contact-card-title {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.contact-panel {
+  background:
+    radial-gradient(circle at bottom right, var(--color-primary-soft), transparent 24%),
+    var(--color-surface);
+}
+
+.contact-details {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.contact-detail-item {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.contact-detail-label {
+  color: var(--color-muted);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.contact-detail-link,
+.contact-detail-value {
+  color: var(--color-text);
+  font-size: clamp(1.05rem, 2vw, 1.2rem);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.contact-detail-note {
+  padding-top: 0.6rem;
+  max-width: 34ch;
+}
+
+@media (max-width: 700px) {
+  .contact-page-stack {
+    gap: 1.5rem;
+  }
+
+  .contact-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .contact-details-card,
+  .contact-panel {
+    padding: 1.2rem;
+  }
+
+  .contact-card-title {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+  }
+
+  .contact-detail-link,
+  .contact-detail-value {
+    font-size: clamp(1rem, 2vw, 1.15rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-page-stack {
+    gap: 1.25rem;
+  }
+
+  .contact-hero-grid {
+    gap: 1rem;
+  }
+
+  .contact-details-card,
+  .contact-panel {
+    padding: 1rem;
+  }
+
+  .contact-card-title {
+    font-size: 1.7rem;
+  }
+
+  .contact-detail-link,
+  .contact-detail-value {
+    font-size: 1.05rem;
+  }
+
+  .contact-details {
+    gap: 1.25rem;
+  }
+}

@@ -1,0 +1,49 @@
+﻿{
+  "featured": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "Node.js",
+    "Express.js",
+    "FastAPI",
+    "Python",
+    "MongoDB",
+    "Supabase",
+    "Rest APIs",
+    "Gemini API",
+    "Groq API",
+    "SiliconFlow API",
+    "Git"
+  ],
+  "categories": [
+    {
+      "name": "Frontend",
+      "items": [
+        "Semantic HTML",
+        "Modern CSS",
+        "Vanilla JavaScript",
+        "Responsive Layouts"
+      ]
+    },
+    {
+      "name": "Backend & AI",
+      "items": [
+        "Node.js & Express.js",
+        "FastAPI (Python)",
+        "REST API Development",
+        "AI Agent Integration (Gemini/Groq/SiliconFlow)",
+        "Database Management (MongoDB/Supabase)"
+      ]
+    },
+    {
+      "name": "Engineering & Workflow",
+      "items": [
+        "Git & Version Control",
+        "ITPEC Engineering Standards",
+        "CRUD Operations",
+        "System Scalability",
+        "API Documentation (OpenAPI/Swagger)"
+      ]
+    }
+  ]
+}

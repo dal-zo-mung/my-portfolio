@@ -1,0 +1,46 @@
+﻿[
+  {
+    "title": "EduBridge-AI",
+    "summary": "An AI-driven career roadmap platform developed for the AI Ready ASEAN Youth Challenge 2026",
+    "description": "Integrated Gemini, Groq, and SiliconFlow APIs to automate educational content retrieval and career path generation.",
+    "stack": ["FastAPI", "Python", "Supabase", "React", "TypeScript", "AI APIs"],
+    "category": "AI Platform",
+    "year": "2026",
+    "featured": true,
+    "liveUrl": " https://edu-bridge-ai-frontend.vercel.app",
+    "repoUrl": "https://github.com/dal-zo-mung/Edubridge-AI"
+  },
+  {
+    "title": "M-Music Lyric Web",
+    "summary": "A full-stack music platform designed for efficient data handling and offline-ready playback features.",
+    "description": "Developed RESTful APIs to manage user-generated lyrics and structured the application for high scalability.",
+    "stack": ["MongoDB", "Express", "Node.js", "JavaScript"],
+    "category": "Web App",
+    "year": "2025",
+    "featured": true,
+    "liveUrl": "https://m-music-8dun.onrender.com/",
+    "repoUrl": "https://github.com/dal-zo-mung/M-Music"
+  },
+  {
+    "title": "AI Agent Services",
+    "summary": "A dedicated backend service focused on testing and integrating various AI agents for automation.",
+    "description": "Utilized YouTube API for data scraping and implemented complex logic to bridge the gap between AI models and web services.",
+    "stack": ["FastAPI", "Python", "REST API"],
+    "category": "Backend",
+    "year": "2025",
+    "featured": true,
+    "liveUrl": "https://fastapi-backend-ai-tests.vercel.app/docs",
+    "repoUrl": "https://github.com/dal-zo-mung/fastapi-backend-ai-tests"
+  },
+  {
+    "title": "Structured C++ Calculator",
+    "summary": "A command-line tool built to demonstrate solid programming fundamentals and error-handling logic.",
+    "description": "Applied structured programming concepts to create a robust calculator with arithmetic operation support.",
+    "stack": ["C++", "CLI", "Logic Design"],
+    "category": "Web App",
+    "year": "2025",
+    "featured": false,
+    "liveUrl": "#",
+    "repoUrl": "https://github.com/dal-zo-mung/Calculator-with-Cpp"
+  }
+]

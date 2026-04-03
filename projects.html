@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Projects page listing portfolio work loaded from structured data."
+    />
+    <title>Projects | Dal Zo Mung Portfolio</title>
+    <link rel="icon" href="assets/images/my-photo1.jpg" sizes="any" />
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body class="page page-projects" data-page="projects">
+    <div class="site-shell">
+      <div data-component="header"></div>
+
+      <main id="main-content">
+        <section class="section page-intro-section">
+          <div class="container stack page-intro" data-reveal>
+            <p class="eyebrow js-projects-page-eyebrow"></p>
+            <h1 class="js-projects-page-title"></h1>
+            <p class="lead js-projects-page-subtitle"></p>
+            <p id="project-summary" class="text-muted js-projects-page-summary"></p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <div
+              id="projects-grid"
+              class="grid auto-grid project-grid project-grid-full"
+              aria-live="polite"
+            ></div>
+          </div>
+        </section>
+      </main>
+
+      <div data-component="footer"></div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

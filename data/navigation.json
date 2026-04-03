@@ -1,0 +1,37 @@
+{
+  "brand": {
+    "name": "Dal Zo Mung",
+    "role": "Full-stack Developer & Backend Specialist"
+  },
+  "menu": [
+    {
+      "label": "Home",
+      "url": "index.html",
+      "current": true
+    },
+    {
+      "label": "About",
+      "url": "about.html",
+      "current": false
+    },
+    {
+      "label": "Projects",
+      "url": "projects.html",
+      "current": false
+    },
+    {
+      "label": "Skills",
+      "url": "skills.html",
+      "current": false
+    },
+    {
+      "label": "Contact",
+      "url": "contact.html",
+      "current": false
+    }
+  ],
+  "theme": {
+    "lightLabel": "Light",
+    "darkLabel": "Dark"
+  }
+}

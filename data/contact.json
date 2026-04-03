@@ -1,0 +1,34 @@
+{
+  "title": "Let's Work Together",
+  "subtitle": "Ready to build something together?",
+  "description": "Reach out by email and I'll get back to you as soon as possible.",
+  "email": "dalzomung.mung@gmail.com",
+  "phone": "+95 9 762 010 113",
+  "location": "Yangon, Myanmar",
+  "availability": "Available for freelance, contract, and full-time opportunities.",
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/dal-zo-mung",
+      "handle": "@dal-zo-mung"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/dal-zo-mung-a0b1c1/",
+      "handle": "dal-zo-mung-a0b1c1"
+    },
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/dalzomung",
+      "handle": "dalzomung"
+    }
+  ],
+  "form": {
+    "nameLabel": "Your Name",
+    "emailLabel": "Your Email",
+    "messageLabel": "Tell me about your project...",
+    "submitLabel": "Send Message",
+    "successMessage": "Thank you! Your message has been sent.",
+    "errorMessage": "Something went wrong. Please try again."
+  }
+}
